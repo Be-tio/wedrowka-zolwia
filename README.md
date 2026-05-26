@@ -1,0 +1,1 @@
+Wędrówka żółwia-cel gry: żółw ma bezpiecznie dojść do oceanu, pokonując przeszkody 
